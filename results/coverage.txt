@@ -1,0 +1,1 @@
+9139 ordered cells, 3425 allowed by the proposition, 0 not covered

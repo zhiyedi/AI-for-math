@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the manuscript by Zhigang Li and identify the revision used for the computations."
+title: "Left-invariant metrics of negative Ricci curvature on complex simple Lie groups"
+authors:
+  - family-names: Li
+    given-names: Zhigang
+preferred-citation:
+  type: unpublished
+  title: "Left-invariant metrics of negative Ricci curvature on complex simple Lie groups"
+  authors:
+    - family-names: Li
+      given-names: Zhigang
+  year: 2026
+  notes: "Research manuscript dated 14 December 2026."

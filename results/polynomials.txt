@@ -1,0 +1,11 @@
+B1 6 PASS
+B2 7 PASS
+B3 6 PASS
+B4 4 PASS
+B5 8 PASS
+B6 8 PASS
+B7 8 PASS
+B8 8 PASS
+B9 8 PASS
+B10 8 PASS
+71 quartics, 15123 coefficient identities, 6258 positive pivots
