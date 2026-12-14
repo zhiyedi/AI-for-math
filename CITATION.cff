@@ -4,6 +4,15 @@ title: "Left-invariant metrics of negative Ricci curvature on complex simple Lie
 authors:
   - family-names: Li
     given-names: Zhigang
+repository-code: "https://github.com/zhiyedi/AI-for-math"
+keywords:
+  - negative Ricci curvature
+  - left-invariant Riemannian metrics
+  - complex simple Lie groups
+  - complex simple Lie algebras
+  - "SL(2,C)"
+  - homogeneous Riemannian geometry
+  - computer-assisted proof
 preferred-citation:
   type: unpublished
   title: "Left-invariant metrics of negative Ricci curvature on complex simple Lie groups"
@@ -11,4 +20,5 @@ preferred-citation:
     - family-names: Li
       given-names: Zhigang
   year: 2026
+  url: "https://github.com/zhiyedi/AI-for-math/blob/f14f2449a4ef7162fa6ae0e08a0c86ff1757ac81/paper/Complex_Simple_Ricci.pdf"
   notes: "Research manuscript dated 14 December 2026."

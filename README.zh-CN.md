@@ -5,7 +5,13 @@
 **作者　Zhigang Li**  
 研究手稿 · 2026 年 12 月 14 日
 
-本文按复秩给出分类的计算机辅助证明。配套算术程序已全部运行通过。由几何问题归约到有限验证的数学推导，尤其是边界估计，仍需独立审查。
+## 摘要
+
+哪些复单李群存在 Ricci 张量严格负定的左不变黎曼度量？本文给出计算机辅助分类：存在这样的度量当且仅当复秩至少为二。复秩一对应的实六维李代数 sl(2,C) 上，每个实正定内积所确定的 Ricci 张量都有正方向，因而连半负定也不可能。对于复秩至少为二的情形，本文给出七个复型的显式度量，其余复型使用已有构造。
+
+配套的有限算术验证可用本仓库代码复算；解析估计以及归约至有限检验的数学推导仍需独立审查。
+
+**关键词：** 复单李群；复单李代数；左不变黎曼度量；负 Ricci 曲率；负里奇曲率；SL(2,C)；齐性黎曼几何；计算机辅助证明。
 
 ## 完整分类
 
@@ -76,5 +82,7 @@ python -B verification/verify.py
 ## 引用格式
 
 Zhigang Li. *Left-invariant metrics of negative Ricci curvature on complex simple Lie groups*. Research manuscript, 14 December 2026.
+
+[固定版本的论文 PDF](https://github.com/zhiyedi/AI-for-math/blob/f14f2449a4ef7162fa6ae0e08a0c86ff1757ac81/paper/Complex_Simple_Ricci.pdf) · [引用元数据](CITATION.cff)
 
 引用计算结果时请同时注明提交或发布版本。

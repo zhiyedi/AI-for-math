@@ -5,7 +5,13 @@
 **Zhigang Li**  
 Research manuscript · 14 December 2026
 
-The manuscript gives a computer-assisted classification by complex rank. The full arithmetic suite passes. The analytic estimates and the reduction to the finite checks remain open to independent mathematical review.
+## Abstract
+
+Which complex simple Lie groups admit left-invariant Riemannian metrics of strictly negative Ricci curvature? This research manuscript gives a computer-assisted classification: such a metric exists exactly when the complex rank is at least two. The rank-one case is governed by the real six-dimensional Lie algebra sl(2,C). The manuscript shows that every real positive-definite inner product on this Lie algebra gives a Ricci tensor with a positive direction, ruling out even nonpositive Ricci curvature. For higher rank, the manuscript gives explicit metrics in seven complex types and uses earlier constructions for the remaining types.
+
+The finite arithmetic checks are reproducible from the code in this repository. The analytic estimates and the reduction to those checks remain open to independent mathematical review.
+
+**Keywords:** negative Ricci curvature; left-invariant Riemannian metrics; complex simple Lie groups and Lie algebras; SL(2,C); homogeneous Riemannian geometry; computer-assisted proof.
 
 ## Classification
 
@@ -78,5 +84,7 @@ For historical context see [E. A. Lauret and C. E. Will, equation (1.1)](https:/
 ## Citation
 
 Zhigang Li. *Left-invariant metrics of negative Ricci curvature on complex simple Lie groups*. Research manuscript, 14 December 2026.
+
+[Versioned manuscript PDF](https://github.com/zhiyedi/AI-for-math/blob/f14f2449a4ef7162fa6ae0e08a0c86ff1757ac81/paper/Complex_Simple_Ricci.pdf) · [Citation metadata](CITATION.cff)
 
 Please include the commit or release used when citing the computations. For a computational question, identify the script, the relevant section and the output observed.
